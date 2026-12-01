@@ -56,3 +56,7 @@ Diagnostics are designed not to include source filenames, target sequence names,
 MarkerShuttle is currently distributed as closed-source software. This public repository intentionally contains support material only; it is not a source mirror.
 
 Please do not open pull requests expecting application source files to be present here. Product feedback and reproducible bug reports are welcome through Issues.
+
+## Documentation index
+
+A concise [machine-readable documentation index](llms.txt) links to the actual features, usage and limitations of this project.

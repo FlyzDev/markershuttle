@@ -1,0 +1,10 @@
+# MarkerShuttle
+
+> Premiere Pro UXP panel for importing and exporting recording markers, OBS/XMEML XML, CSV, TSV, SRT and timestamp text. Preview markers and apply a timeline offset.
+
+Public support repository only; closed-source application. README states version 1.0.0, Premiere Pro 25.6+, Windows and macOS. Local operation; check actual distribution separately. No affiliation with Adobe.
+
+## Documentation
+
+- [Compatibility, features and support](https://github.com/FlyzDev/markershuttle/blob/main/README.md)
+- [Issue tracker](https://github.com/FlyzDev/markershuttle/issues)
