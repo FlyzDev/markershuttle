@@ -10,6 +10,14 @@ Public support and feedback tracker for **MarkerShuttle**, a Premiere Pro UXP pa
 - Adobe Premiere Pro **25.6 or newer**
 - Windows and macOS
 
+## Get MarkerShuttle
+
+MarkerShuttle 1.0.0 is coming to **aescripts + aeplugins** (pay what you want, suggested US$9.99). The store link will be added here when the listing is live.
+
+- [Install guide](INSTALL.md) — install, verify, update, uninstall
+- [Privacy](PRIVACY.md) — runs locally, no network, no account
+- [Changelog](CHANGELOG.md)
+
 ## What MarkerShuttle does
 
 MarkerShuttle is built around recording-to-edit workflows, including OBS/XMEML markers. It can:
