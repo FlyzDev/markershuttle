@@ -12,7 +12,7 @@ Public support and feedback tracker for **MarkerShuttle**, a Premiere Pro UXP pa
 
 ## Get MarkerShuttle
 
-MarkerShuttle 1.0.0 is coming to **aescripts + aeplugins** (pay what you want, suggested US$9.99). The store link will be added here when the listing is live.
+MarkerShuttle 1.0.0 is available on **[aescripts + aeplugins](__AESCRIPTS_URL__)** (pay what you want, suggested US$9.99).
 
 - [Install guide](INSTALL.md) — install, verify, update, uninstall
 - [Privacy](PRIVACY.md) — runs locally, no network, no account
