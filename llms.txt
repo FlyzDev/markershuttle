@@ -8,3 +8,6 @@ Public support repository only; closed-source application. README states version
 
 - [Compatibility, features and support](https://github.com/FlyzDev/markershuttle/blob/main/README.md)
 - [Issue tracker](https://github.com/FlyzDev/markershuttle/issues)
+- [Install guide](https://github.com/FlyzDev/markershuttle/blob/main/INSTALL.md)
+- [Privacy](https://github.com/FlyzDev/markershuttle/blob/main/PRIVACY.md)
+- [Changelog](https://github.com/FlyzDev/markershuttle/blob/main/CHANGELOG.md)
